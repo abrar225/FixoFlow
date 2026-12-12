@@ -1,8 +1,8 @@
+<img src=".github/project-cover.svg" width="100%" alt="FixoFlow · Turn speech into text without leaving your device.">
+
+[Download](https://fixoflow.tech/download/) · [Audio](fixoflow/audio/) · [Recognition](fixoflow/stt/) · [Tests](tests/)
+
 <div align="center">
-  <img src="fixoflow/ui/assets/flow-fold.png" width="88" alt="Fixo Flow Fold logo" />
-
-# Fixo Flow
-
 ### A little freedom from your keyboard.
 
 Free, open-source voice dictation. Speak into your everyday apps, with recognition on your computer.
